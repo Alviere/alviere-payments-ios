@@ -5,7 +5,7 @@ let package = Package(
     name: "PaymentsSDK",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -18,12 +18,12 @@ let package = Package(
         .package(
             name: "AlCore",
             url: "https://github.com/Alviere/alviere-core-ios.git",
-            .exact("0.9.32")
+            .exact("0.9.33")
         ),
         .package(
             name: "AlCamera",
             url: "https://github.com/Alviere/alviere-camera-ios.git",
-            .exact("1.6.0")
+            .exact("1.7.0")
         )
     ],
     targets: [
@@ -38,8 +38,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PaymentsSDK",
-            url: "https://github.com/Alviere/alviere-payments-ios/releases/download/0.9.32/PaymentsSDK.xcframework.zip",
-            checksum: "c576de6f7400aa54ba3d8221a02df32c7a13c5d91757231e0f7765db14221658"
+            url: "https://github.com/Alviere/alviere-payments-ios/releases/download/0.9.33/PaymentsSDK.xcframework.zip",
+            checksum: "01db1c8afe3194ae5e5ddc1b00719a05f8a0946a85ebe1dee38c7e25ac342a7d"
         )
     ]
 )

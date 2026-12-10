@@ -5,6 +5,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+
+## [0.9.33] 2026-12-10
+
+### Added
+- Added PASSTHROUGH wallet type.
+- Added RECOVERY transaction type, and origin and destination wallet fields, child transactions, ACH reference and dispute details recovered amount, typed status and status reason to transactions.
+- Added verified flag and bank name to bank payment methods.
+- Added description and ACH reference on load, withdraw and transfer funds.
+- Added external id, amount and description filters to the transaction lists.
+
+### Changed
+- Exposed the full API response on create card payment method, and on load, withdraw, transfer and send funds.
+- Alcore integration update.
+- Update camera dependency (Mitek MiSnap 5.12.0).
+- Update minimum supported version to iOS 15.0.
+
+### Fixed
+- Fixed cash loading methods documentation grouping.
+- Fixed list checks query filters not being sent.
+
+
 ## [0.9.32] 2026-07-22
 
 ### Added
